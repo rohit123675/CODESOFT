@@ -4,8 +4,6 @@ This repository contains all the tasks completed during my Python Programming In
 
 The purpose of this internship was to build projects and gain hands-on experience in Python development. Each task is contained within its own script.
 
-## 🚀 Completed Tasks
-
 Here are the projects I built for the internship:
 
 ### 1. Task 2: Calculator
